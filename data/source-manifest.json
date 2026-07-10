@@ -1,0 +1,61 @@
+[
+  {
+    "id": "dow-directory-2026",
+    "title": "2026 DoW Directory Update 7",
+    "filename": "2026 DoW Directory Update 7.pdf",
+    "date": "2026",
+    "category": "directory",
+    "usedFor": [
+      "organizational structure",
+      "portfolio acquisition executives",
+      "capability program executives",
+      "program offices",
+      "go-to-market and acquisition pathways"
+    ],
+    "knownLimitation": "Not an official U.S. government publication; compiled from public sources and may be outdated."
+  },
+  {
+    "id": "dod-procurement-fy26",
+    "title": "DoD FY 26 Procurement Budget Estimates",
+    "filename": "DoD FY 26 Procurement Budget Estimates.pdf",
+    "date": "FY2026",
+    "category": "procurement",
+    "usedFor": [
+      "procurement budget lines",
+      "Defense-Wide accounts",
+      "budget activity categories",
+      "procurement justification notes"
+    ],
+    "knownLimitation": "Budget estimates show requested procurement lines and justification context, not guaranteed funding availability."
+  },
+  {
+    "id": "dow-strategic-plan-fy26-30",
+    "title": "FY26-30 DoW Strategic Plan",
+    "filename": "FY26-30 DoW Strategic Plan 6Apr2026 r18.pdf",
+    "date": "FY2026-FY2030",
+    "category": "strategy",
+    "usedFor": [
+      "strategic goals",
+      "modernization priorities",
+      "digital-first operations",
+      "AI accessibility",
+      "procurement acceleration"
+    ],
+    "knownLimitation": "Strategic plans describe priorities and objectives, not named funding lines or guaranteed transition paths."
+  },
+  {
+    "id": "defense-budget-overview-fy26",
+    "title": "FY2026 Budget Request Overview Book",
+    "filename": "FY2026_Budget_Request_Overview_Book.pdf",
+    "date": "FY2026",
+    "category": "budget",
+    "usedFor": [
+      "defense budget priorities",
+      "mission themes",
+      "industrial base investment",
+      "innovation acceleration",
+      "service-level priorities"
+    ],
+    "knownLimitation": "Overview books summarize priorities and topline themes; they are directional context rather than office-level outreach guidance."
+  }
+]

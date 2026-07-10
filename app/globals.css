@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --background: #07111f;
+  --foreground: #edf3fb;
+  --surface: rgba(7, 17, 31, 0.68);
+  --surface-strong: rgba(10, 24, 44, 0.92);
+  --surface-soft: rgba(234, 242, 255, 0.08);
+  --line: rgba(162, 194, 235, 0.16);
+  --line-strong: rgba(162, 194, 235, 0.3);
+  --ink-soft: rgba(220, 232, 248, 0.76);
+  --accent: #8bc8ff;
+  --success: #6bd6a7;
+  --font-ui: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-code: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-ui);
+  --font-mono: var(--font-code);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-ui);
+  background-image:
+    radial-gradient(circle at top left, rgba(95, 167, 232, 0.22), transparent 30%),
+    radial-gradient(circle at 80% 10%, rgba(67, 102, 158, 0.26), transparent 28%),
+    linear-gradient(180deg, rgba(7, 17, 31, 1) 0%, rgba(4, 10, 19, 1) 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(162, 194, 235, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(162, 194, 235, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent 85%);
+}
+
+* {
+  border-color: var(--line);
+}
+
+::selection {
+  background: rgba(139, 200, 255, 0.28);
+  color: white;
+}
+
+.surface-card {
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--line);
+  box-shadow: 0 32px 80px -42px rgba(0, 0, 0, 0.8);
+}
+
+.surface-strong {
+  background: var(--surface-strong);
+}
+
+.section-title {
+  font-size: 0.78rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.copy-soft {
+  color: var(--ink-soft);
+}
